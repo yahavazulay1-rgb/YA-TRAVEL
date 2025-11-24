@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>YA Travel – סוכנות טיסות</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    color:white;
+    background: url('https://www.izikbi.com/files/catalog/item/thumb/613428_BIN043.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x:hidden;
+    text-align:center;
+}
+header {
+    background: rgba(52,152,219,0.85);
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px; /* להרחיק את הלוגו מהכותרת */
+}
+header img {
+    width:120px; /* לוגו גדול */
+    height:auto;
+}
+header h1 { 
+    margin:0; 
+    font-size:36px; 
+}
+nav { 
+    margin-top:10px; 
+}
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    transition:0.2s;
+}
+nav a:hover { color:#ffdd59; }
+
+/* מטוס נע */
+#plane {
+    position:absolute;
+    top:50px;
+    left:-100px;
+    width:80px;
+    animation:fly 20s linear infinite;
+    z-index:1;
+}
+@keyframes fly {
+    0% { left:-100px; transform:rotate(0deg); }
+    50% { left:80%; transform:rotate(10deg); }
+    100% { left:100%; transform:rotate(0deg); }
+}
+
+section {
+    padding:50px 20px;
+    position:relative;
+    z-index:2;
+}
+.intro-text {
+    background: rgba(0,0,0,0.4);
+    padding:20px;
+    margin:20px auto;
+    border-radius:12px;
+    width:80%;
+    max-width:800px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* כפתור חיפוש טיסות */
+.external-button {
+    display:inline-block;
+    padding:15px 30px;
+    background:#ffdd59;
+    color:black;
+    font-weight:bold;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:18px;
+    margin-top:20px;
+    transition:0.2s;
+}
+.external-button:hover { background:#f1c40f; }
+
+/* גלריית יעדים */
+.gallery {
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+.gallery img {
+    width:100%;
+    border-radius:12px;
+    transition:0.3s;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow:0 0 15px rgba(255,255,255,0.4);
+}
+
+/* צור קשר */
+.contact-form {
+    background: rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:12px;
+    width:80%;
+    max-width:600px;
+    margin: 20px auto;
+}
+.contact-form input, .contact-form textarea, .contact-form button {
+    width:90%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+    font-size:16px;
+}
+.contact-form button {
+    background:#ffdd59;
+    color:black;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.2s;
+}
+.contact-form button:hover { background:#f1c40f; }
+
+footer {
+    background: rgba(52,152,219,0.85);
+    padding:20px;
+    text-align:center;
+}
+footer a {
+    margin:0 10px;
+    color:white;
+    font-size:24px;
+    text-decoration:none;
+    transition:0.2s;
+}
+footer a:hover { color:#ffdd59; }
+</style>
+</head>
+<body>
+
+<!-- מטוס נע -->
+<img id="plane" src="https://www.boeing.co.il/content/theboeingcompany/il/he/products-and-services/commercial-airplanes/737/_jcr_content/root/container_2091943792/hero_teaser.coreimg.png/1702090898720/737-ng-headera878.png" alt="מטוס">
+
+<header>
+<img src="KHDN.png" alt="לוגו סוכנות" />
+<h1>YA Travel – סוכנות טיסות</h1>
+<img src="KHDN.png"לוגו סוכנות" />
+</header>
+
+<section id="home">
+<h2>ברוכים הבאים!</h2>
+<div class="intro-text">
+נמאס לכם לשלם המון על טיסות?<br>
+הכירו את YA Travel – הסוכנות שמוצאת לכם את המחירים הכי טובים, הכי מהר, ובלי כאב ראש.<br>
+אנחנו דואגים שתטוסו בראש שקט, עם שירות אישי, זמינות גבוהה ומבצעים שלא תמצאו בשום מקום אחר.<br><br>
+YA Travel – טסים חכם, משלמים פחות.
+</div>
+</section>
+
+<section id="flights">
+<h2>חיפוש טיסות</h2>
+<a href="https://www.travelor.com/he?fid=59137" class="external-button">לחיפוש טיסות לחצו על הכפתור</a>
+</section>
+
+<section id="gallery">
+<h2>יעדים מומלצים</h2>
+<div class="gallery">
+<img src="https://media.reshet.tv/image/upload/t_image_article_800/v1597429235/shutterstock_151616084_ngaghu.jpg" alt="דובאי">
+<img src="https://itinerary.expert/wp-content/uploads/2024/05/cyprus-1.jpg" alt="קפריסין">
+<img src="https://www.gaudi.co.il/wp-content/uploads/2024/11/pexels-huy-phan-316220-1383775-768x512.jpg" alt="יוון">
+</div>
+</section>
+
+<section id="contact">
+<h2>צור קשר</h2>
+<form class="contact-form" action="https://formspree.io/f/xyzvajrk" method="POST">
+<input type="text" name="name" placeholder="שם מלא" required>
+<input type="email" name="email" placeholder="אימייל" required>
+<input type="text" name="phone" placeholder="טלפון">
+<textarea name="message" placeholder="הודעה" rows="5" required></textarea>
+<button type="submit">שלח</button>
+<div id="status" style="margin-top:10px; font-weight:bold;"></div>
+</form>
+</section>
+
+<footer>
+עקבו אחרינו:
+<a href= "97250-338-8225">WHATSAPP</a>
+<a href="https://www.facebook.com/ya.boutique.travel">Facebook</a>
+<a href="https://www.instagram.com/ya_boutique_travel/?utm_source=ig_web_button_share_sheet">Instagram</a>
+<a href="https://www.tiktok.com/@yatravel1?_r=1&_t=ZS-91e8gkiBv8B">TIKTOK</a>
+</footer>
+
+<script>
+// הודעת הצלחה לאחר שליחה (ללא רענון)
+const form = document.querySelector('.contact-form');
+form.addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(form);
+    fetch(form.action, {
+        method: form.method,
+        body: data,
+        headers: { 'Accept': 'application/json' }
+    }).then(response => {
+        if(response.ok) {
+            document.getElementById('status').innerText = "ההודעה נשלחה! נחזור אליך בהתאם.";
+            form.reset();
+        } else {
+            document.getElementById('status').innerText = "אירוע שגיאה, נסה שוב.";
+        }
+    }).catch(error => {
+        document.getElementById('status').innerText = "אירוע שגיאה, נסה שוב.";
+    });
+});
+</script>
+
+</body>
+</html>
